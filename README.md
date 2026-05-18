@@ -1,145 +1,190 @@
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=header" width="100%"/>
 
-### Zishan Sheikh  
-<!-- <div align="center">
-<img src="https://imgtr.ee/images/2023/06/19/Zp0Pc.png" align="center" style="width: 100%" />
-</div>   -->
-  
-
-### <div align="center">I'm Zishan Sheikh, full-stack web and app developer and technology enthusiast. With a strong background in web development and design, I love bringing ideas to life through elegant and functional code. I thrive on challenges and constantly seek opportunities to expand my skills and knowledge.
-
-Currently, I am the founder of Trend Stitchers, a startup focused on providing customers with a personalized clothing experience. Through my technical abilities and innovative approach, I have developed the website to meet all the needs of our users while addressing market gaps in the fashion industry.</div>  
-  
-
-- 🔭 I’m currently working on AI projects and their various uses in business  
-  
-
-- 🌱 I’m currently learning TensorFlow  
-  
-
-- ❓ Ask me about anything related to Web Development and related technologies  
-  
-
-- ⚡ [“hip”,”hip”] (hip hip array!)  
-  
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="25" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="25" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="25" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="25" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="25" /></a>  
-<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="25" /></a>  
-<a href="https://wordpress.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="25" /></a>  
-<a href="https://dart.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dartlang-icon.svg" alt="Dart" height="25" /></a>  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="25" /></a>  
 </div>
 
-</td><td valign="top" width="33%">
+<div align="center">
 
+# Zishan Sheikh
 
+**Full Stack Engineer · Product Builder · Engineering Leader**
 
-### Backend  
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="25" /></a>  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="25" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="25" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="25" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="25" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="25" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="25" /></a>  
-<a href="https://dart.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dartlang-icon.svg" alt="Dart" height="25" /></a>  
-<a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="25" /></a>  
-<a href="https://www.apachefriends.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/xampp.png" alt="XAMPP" height="25" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="25" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="25" /></a>  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+products+used+by+thousands+across+India;6%2B+years+in+full-stack+engineering;Node.js+%7C+Flutter+%7C+React+%7C+PostgreSQL+%7C+Redis;Shipping+real-world+healthcare+%26+e-commerce+platforms;Privacy-first+architecture+%26+distributed+systems)](https://git.io/typing-svg)
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-zishan--sheikh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/zishan-sheikh)
+[![GitHub](https://img.shields.io/badge/GitHub-zishansheikhh-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zishansheikhh)
+[![Twitter](https://img.shields.io/badge/Twitter-zishansheikhh-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/zishansheikhh)
+[![Medium](https://img.shields.io/badge/Medium-zishansheikh35-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@zishansheikh35)
+[![Profile Views](https://komarev.com/ghpvc/?username=zishansheikhh&style=flat-square&color=7C3AED&label=Profile+Views)](https://github.com/zishansheikhh)
+
 </div>
 
-</td><td valign="top" width="33%">
+---
 
+## `$ whoami`
 
+```typescript
+const zishan: Engineer = {
+  title:      "Full Stack Engineer → Engineering Lead",
+  location:   "India 🇮🇳",
+  experience: "6+ years",
 
-### DevOps  
-<div align="center">  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="25" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="25" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="25" /></a>  
+  currentlyBuilding: [
+    "guturgu.com       → End-to-end encrypted messaging app (Flutter + Signal Protocol)",
+    "daawatsaathi.com  → Event RSVP platform",
+    "everycinematicuniverse.com → Cinematic universe content platform",
+  ],
+
+  expertise: [
+    "Distributed backend architecture",
+    "Healthcare & e-commerce systems at scale",
+    "RBAC, multi-tenant SaaS, real-time systems",
+    "Privacy-first product engineering",
+  ],
+
+  learning:   ["LangGraph", "Vector Databases", "Semantic Kernel"],
+  aspiration: "Engineering Manager · Technical Lead",
+  funFact:    `["hip","hip"]  // hip hip array!`,
+};
+```
+
+---
+
+## ✦ What I Build
+
+> I don't just write code — I architect systems that handle real users, real data, and real stakes.
+
+<br/>
+
+| Product | Domain | Stack | Impact |
+|---------|--------|-------|--------|
+| **Guturgu** | Privacy Messaging App | Flutter · Node.js · Signal Protocol · PostgreSQL · Redis | E2E encrypted messages, calls & media — zero data collection |
+| **Booking Management** | Healthcare Platform | Node.js · Express · PostgreSQL · Sequelize · Redis | Doctor booking, hospital management, pharmacy e-commerce, wallet system |
+| **DaawatSaathi** | Food & Hospitality | Full Stack | Connecting hosts and guests for authentic dining experiences |
+| **EveryCinematicUniverse** | Content Platform | Full Stack | Cinematic universe tracker with structured data & media |
+
+---
+
+## ✦ Engineering Depth
+
+### Systems I've designed and shipped
+
+```
+Healthcare Platform
+├── 🏥  Hospital-scoped patient ID system with atomic sequences + row-level locking
+├── 💊  Pharmacy e-commerce with cart, discounts, and wallet integration
+├── 📅  Doctor & appointment booking engine with RBAC
+├── 🔒  Decoupled user identity architecture (UUID-first, no FK constraints)
+├── ⚡  Redis caching layer with ioredis for high-read endpoints
+├── 🔄  Pre-computed product scoring via cron jobs
+└── 🌐  Cloudflare CDN integration for media delivery
+
+Guturgu (Messaging App)
+├── 🔑  AES-256-GCM ephemeral message key encryption
+├── 🔐  X3DH + Signal Double Ratchet for forward secrecy
+├── 📞  DTLS-SRTP for encrypted P2P voice & video calls
+├── 🧂  libsodium (NaCl) authenticated symmetric encryption
+├── 👥  Sender Key protocol for efficient group messaging
+└── 🖼️  Client-side media encryption before upload
+```
+
+---
+
+## ✦ Tech Stack
+
+<div align="center">
+
+### Languages & Frameworks
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+### Databases & Infrastructure
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
+
+### Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### Design & Tooling
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+### Currently Exploring
+![LangChain](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/Vector_DBs-412991?style=flat-square&logo=openai&logoColor=white)
+![Microsoft](https://img.shields.io/badge/Semantic_Kernel-00A4EF?style=flat-square&logo=microsoft&logoColor=white)
+
 </div>
 
-</td></tr></table>  
+---
 
-<br/>  
-
-
-## Connect with me  
-<div align="center">
-<a href="https://github.com/zishansheikhh" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/zishansheikhh" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/zishan-sheikh" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/zishansheikhh" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/zishansheikhh" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="https://medium.com/@zishansheikh35" target="_blank">
-<img src=https://img.shields.io/badge/medium-%23292929.svg?&style=for-the-badge&logo=medium&logoColor=white alt=medium style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=zishansheikhh&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
-
-
-## Recent Blog Posts  
-<!-- BLOG-POST-LIST:START -->  
-If things goes well, this section should automatically be replaced by a list of your blog posts after you commit your readme file. 
-<!-- BLOG-POST-LIST:END -->  
-
-<br/>  
-
-<div align="center"><img src="https://rishavanand.github.io/static/images/spotify-readme-example.svg" /></div>  
-
-<br/>  
+## ✦ GitHub Stats
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=zishansheikhh&&style=flat-square" align="center" />
-</div>  
-  
 
-<br/>  
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=zishansheikhh&show_icons=true&count_private=true&hide_border=true&theme=midnight-purple&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" />
+&nbsp;&nbsp;
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zishansheikhh&hide_border=true&layout=compact&theme=midnight-purple&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=6" />
+
+</div>
 
 <div align="center">
-            <a href="https://paypal.me/mzainsheikh" target="_blank" style="display: inline-block;">
-                <img
-                    src="https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square&logo=paypal" 
-                    align="center"
-                />
-            </a></div>
-<br />
 
-<!---
-zishansheikhh/zishansheikhh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=zishansheikhh&hide_border=true&theme=midnight-purple&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" width="500"/>
+
+</div>
+
+---
+
+## ✦ Beyond the Code
+
+```
+🏗️  Founder         →  Running Trend Stitchers, a fashion-tech startup
+📹  Cinematographer →  Mobile cinematography on Honor 200 Pro · DaVinci Resolve workflow
+💪  Discipline      →  Structured fitness & nutrition tracking — same rigour I apply to systems
+📚  Always learning →  Currently deep-diving into AI agents, LLMs, and semantic search
+```
+
+---
+
+## ✦ I'm Looking For
+
+> Engineering leadership roles — **Team Lead · Technical Lead · Senior Engineer** — where I can architect systems, mentor engineers, and drive product at scale.
+
+If you're building something ambitious at **Microsoft · Google · Apple · Cisco · Deloitte · TCS** or any company solving hard problems, I'd love to talk.
+
+📩 **Reach me:** [LinkedIn](https://linkedin.com/in/zishan-sheikh) · [Twitter](https://twitter.com/zishansheikhh) · [Medium](https://medium.com/@zishansheikh35)
+
+---
+
+## ✦ Recent Writing
+
+<!-- BLOG-POST-LIST:START -->
+*Blog posts auto-populate here via GitHub Actions.*
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
+
+*"Ship real things. Solve real problems. Build with integrity."*
+
+</div>
